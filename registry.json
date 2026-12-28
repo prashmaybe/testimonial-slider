@@ -1,0 +1,50 @@
+{
+  "slug": "testimonial-slider",
+  "name": "testimonial-slider",
+  "title": "Testimonial Slider",
+  "version": "1.0.0",
+  "minBoodooVersion": "1.0.0",
+  "maxBoodooVersion": "1.4.7",
+  "description": "Responsive testimonial slider with 5-star ratings, highlighted active card, circular prev/next navigation buttons, and author avatars built with Boodoo components.",
+  "layer": "organism",
+  "platforms": [
+    "html",
+    "js",
+    "react",
+    "vue",
+    "react-native"
+  ],
+  "stacks": [
+    "html",
+    "js",
+    "react",
+    "vue",
+    "react-native"
+  ],
+  "dependencies": {},
+  "preview": "preview/index.html",
+  "repoUrl": "https://github.com/prashmaybe/testimonial-slider",
+  "repository": "https://github.com/prashmaybe/testimonial-slider",
+  "files": [
+    "html/testimonial-slider.css",
+    "html/testimonial-slider.html",
+    "js/testimonial-slider.js",
+    "react/TestimonialSlider.tsx",
+    "vue/TestimonialSlider.vue",
+    "react-native/TestimonialSlider.tsx",
+    "preview/index.html"
+  ],
+  "variants": {
+    "default": {
+      "description": "3-column testimonial slider with active center highlight and arrow controls",
+      "files": [
+        "html/testimonial-slider.css",
+        "html/testimonial-slider.html",
+        "js/testimonial-slider.js",
+        "react/TestimonialSlider.tsx",
+        "vue/TestimonialSlider.vue",
+        "react-native/TestimonialSlider.tsx"
+      ]
+    }
+  }
+}

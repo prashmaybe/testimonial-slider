@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en" data-boodoo-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Testimonial Slider</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boodoo@1.4.7/dist/css/boodoo.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/css/haticons.min.css" />
+  <link rel="stylesheet" href="./testimonial-slider.css" />
+</head>
+
+<body class="bg-light">
+  <main class="container py-2">
+    <section
+      id="testimonialCarousel"
+      class="carousel slide d-flex flex-column gap-2"
+      data-boodoo-ride="carousel"
+      aria-label="Customer testimonials"
+    >
+      <header class="d-flex align-items-center justify-content-between gap-1">
+        <h2 class="fs-2xl fw-bold mb-0">Testimonials</h2>
+        <div class="d-flex align-items-center gap-0.5">
+          <button
+            type="button"
+            class="boodoo-testimonials__nav btn btn-outline-primary rounded-pill d-flex align-items-center justify-content-center p-0"
+            data-boodoo-target="#testimonialCarousel"
+            data-boodoo-slide="prev"
+            aria-label="Previous testimonial"
+          >
+            <i class="hi-arrow-left" aria-hidden="true"></i>
+          </button>
+          <button
+            type="button"
+            class="boodoo-testimonials__nav btn btn-primary rounded-pill d-flex align-items-center justify-content-center p-0"
+            data-boodoo-target="#testimonialCarousel"
+            data-boodoo-slide="next"
+            aria-label="Next testimonial"
+          >
+            <i class="hi-arrow-right" aria-hidden="true"></i>
+          </button>
+        </div>
+      </header>
+
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row g-1">
+            <div class="col-12 col-md-4">
+              <article class="card rounded-4 border p-1 h-100">
+                <div class="card-body d-flex flex-column gap-1 p-0.5">
+                  <div class="d-flex gap-0.5 text-warning" aria-label="5 out of 5 stars">
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                  </div>
+                  <p class="text-muted mb-0">
+                    <span>Pagedone is simply the best tool of investment in the market right now.</span>
+                  </p>
+                  <div class="d-flex align-items-center gap-1 pt-0.5">
+                    <img
+                      src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80"
+                      alt="Emily Johnson"
+                      class="boodoo-testimonials__avatar rounded-pill"
+                    />
+                    <div>
+                      <p class="fw-semibold fs-sm mb-0"><span>Emily Johnson</span></p>
+                      <p class="text-muted fs-xs mb-0"><span>CEO</span></p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-4">
+              <article class="card rounded-4 border border-primary shadow-sm p-1 h-100">
+                <div class="card-body d-flex flex-column gap-1 p-0.5">
+                  <div class="d-flex gap-0.5 text-primary" aria-label="5 out of 5 stars">
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                  </div>
+                  <p class="mb-0">
+                    <span>I was hesitant to try pagedone at first, but I'm so glad I did - it's exceeded all of my expectations.</span>
+                  </p>
+                  <div class="d-flex align-items-center gap-1 pt-0.5">
+                    <img
+                      src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80"
+                      alt="Ethan Miller"
+                      class="boodoo-testimonials__avatar rounded-pill"
+                    />
+                    <div>
+                      <p class="fw-semibold fs-sm text-primary mb-0"><span>Ethan Miller</span></p>
+                      <p class="text-muted fs-xs mb-0"><span>Product Designer</span></p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-4">
+              <article class="card rounded-4 border p-1 h-100">
+                <div class="card-body d-flex flex-column gap-1 p-0.5">
+                  <div class="d-flex gap-0.5 text-warning" aria-label="5 out of 5 stars">
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                  </div>
+                  <p class="text-muted mb-0">
+                    <span>Pagedone stands out as the most user-friendly and effective solution I've ever used.</span>
+                  </p>
+                  <div class="d-flex align-items-center gap-1 pt-0.5">
+                    <img
+                      src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80"
+                      alt="Olivia Carter"
+                      class="boodoo-testimonials__avatar rounded-pill"
+                    />
+                    <div>
+                      <p class="fw-semibold fs-sm mb-0"><span>Olivia Carter</span></p>
+                      <p class="text-muted fs-xs mb-0"><span>Design Lead</span></p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="row g-1">
+            <div class="col-12 col-md-4">
+              <article class="card rounded-4 border p-1 h-100">
+                <div class="card-body d-flex flex-column gap-1 p-0.5">
+                  <div class="d-flex gap-0.5 text-warning" aria-label="5 out of 5 stars">
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                  </div>
+                  <p class="text-muted mb-0">
+                    <span>Clean tokens, fast builds, and zero lock-in across our web and mobile teams.</span>
+                  </p>
+                  <div class="d-flex align-items-center gap-1 pt-0.5">
+                    <img
+                      src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80"
+                      alt="Noah Bennett"
+                      class="boodoo-testimonials__avatar rounded-pill"
+                    />
+                    <div>
+                      <p class="fw-semibold fs-sm mb-0"><span>Noah Bennett</span></p>
+                      <p class="text-muted fs-xs mb-0"><span>Staff Engineer</span></p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-4">
+              <article class="card rounded-4 border border-primary shadow-sm p-1 h-100">
+                <div class="card-body d-flex flex-column gap-1 p-0.5">
+                  <div class="d-flex gap-0.5 text-primary" aria-label="5 out of 5 stars">
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                  </div>
+                  <p class="mb-0">
+                    <span>Our shipping speed doubled after switching to a single shared design system.</span>
+                  </p>
+                  <div class="d-flex align-items-center gap-1 pt-0.5">
+                    <img
+                      src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=120&q=80"
+                      alt="Maya Rivera"
+                      class="boodoo-testimonials__avatar rounded-pill"
+                    />
+                    <div>
+                      <p class="fw-semibold fs-sm text-primary mb-0"><span>Maya Rivera</span></p>
+                      <p class="text-muted fs-xs mb-0"><span>Creative Director</span></p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-4">
+              <article class="card rounded-4 border p-1 h-100">
+                <div class="card-body d-flex flex-column gap-1 p-0.5">
+                  <div class="d-flex gap-0.5 text-warning" aria-label="5 out of 5 stars">
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                  </div>
+                  <p class="text-muted mb-0">
+                    <span>Dark mode and accessibility just work right out of the box.</span>
+                  </p>
+                  <div class="d-flex align-items-center gap-1 pt-0.5">
+                    <img
+                      src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=120&q=80"
+                      alt="Lucas Kim"
+                      class="boodoo-testimonials__avatar rounded-pill"
+                    />
+                    <div>
+                      <p class="fw-semibold fs-sm mb-0"><span>Lucas Kim</span></p>
+                      <p class="text-muted fs-xs mb-0"><span>Frontend Lead</span></p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="row g-1">
+            <div class="col-12 col-md-4">
+              <article class="card rounded-4 border p-1 h-100">
+                <div class="card-body d-flex flex-column gap-1 p-0.5">
+                  <div class="d-flex gap-0.5 text-warning" aria-label="5 out of 5 stars">
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                  </div>
+                  <p class="text-muted mb-0">
+                    <span>Best component kit we have used for rapid product prototyping.</span>
+                  </p>
+                  <div class="d-flex align-items-center gap-1 pt-0.5">
+                    <img
+                      src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=80"
+                      alt="Sophia Patel"
+                      class="boodoo-testimonials__avatar rounded-pill"
+                    />
+                    <div>
+                      <p class="fw-semibold fs-sm mb-0"><span>Sophia Patel</span></p>
+                      <p class="text-muted fs-xs mb-0"><span>VP Product</span></p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-4">
+              <article class="card rounded-4 border border-primary shadow-sm p-1 h-100">
+                <div class="card-body d-flex flex-column gap-1 p-0.5">
+                  <div class="d-flex gap-0.5 text-primary" aria-label="5 out of 5 stars">
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                  </div>
+                  <p class="mb-0">
+                    <span>Consistency across HTML, React, and Vue saved us weeks of QA.</span>
+                  </p>
+                  <div class="d-flex align-items-center gap-1 pt-0.5">
+                    <img
+                      src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=120&q=80"
+                      alt="Daniel Brooks"
+                      class="boodoo-testimonials__avatar rounded-pill"
+                    />
+                    <div>
+                      <p class="fw-semibold fs-sm text-primary mb-0"><span>Daniel Brooks</span></p>
+                      <p class="text-muted fs-xs mb-0"><span>Engineering Manager</span></p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-4">
+              <article class="card rounded-4 border p-1 h-100">
+                <div class="card-body d-flex flex-column gap-1 p-0.5">
+                  <div class="d-flex gap-0.5 text-warning" aria-label="5 out of 5 stars">
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                    <i class="hi-star" aria-hidden="true"></i>
+                  </div>
+                  <p class="text-muted mb-0">
+                    <span>Tiny footprint, crisp typography, and genuinely zero runtime bloat.</span>
+                  </p>
+                  <div class="d-flex align-items-center gap-1 pt-0.5">
+                    <img
+                      src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?auto=format&fit=crop&w=120&q=80"
+                      alt="Liam Foster"
+                      class="boodoo-testimonials__avatar rounded-pill"
+                    />
+                    <div>
+                      <p class="fw-semibold fs-sm mb-0"><span>Liam Foster</span></p>
+                      <p class="text-muted fs-xs mb-0"><span>Tech Lead</span></p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/boodoo@1.4.7/dist/js/boodoo.min.js"></script>
+  <script src="../js/testimonial-slider.js"></script>
+</body>
+
+</html>

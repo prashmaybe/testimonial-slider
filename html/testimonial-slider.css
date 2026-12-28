@@ -1,0 +1,16 @@
+/* Boodoo Testimonial Slider — Minimal custom CSS.
+ * Carousel behavior, layout, cards, borders, colors, and typography
+ * use native Boodoo framework components and var(--boodoo-*) tokens.
+ */
+
+.boodoo-testimonials__avatar {
+  width: 2.75rem;
+  height: 2.75rem;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.boodoo-testimonials__nav {
+  width: 2.5rem;
+  height: 2.5rem;
+}
